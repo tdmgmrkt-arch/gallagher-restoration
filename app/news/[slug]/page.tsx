@@ -30,13 +30,20 @@ export async function generateMetadata({
   const brandedTitle = post.title.includes("Gallagher")
     ? post.title
     : `${post.title} | Gallagher Restoration`;
+  // Prefer the hand-written SEO fields, matching how service, city and county
+  // pages consume metaTitle/metaDescription in app/[slug]/page.tsx. The branded
+  // title and the excerpt are only fallbacks for the legacy posts that have
+  // neither: both run well past what search engines display (88-94 and 219-227
+  // characters respectively on the modern posts).
+  const seoTitle = post.metaTitle ?? brandedTitle;
+  const seoDescription = post.metaDescription ?? post.excerpt;
   return {
-    title: brandedTitle,
-    description: post.excerpt,
+    title: seoTitle,
+    description: seoDescription,
     alternates: { canonical: `/news/${post.slug}` },
     openGraph: {
       title: post.title,
-      description: post.excerpt,
+      description: seoDescription,
       type: "article",
       url: `https://gallagherrestoration.com/news/${post.slug}`,
       publishedTime: post.datePublished,

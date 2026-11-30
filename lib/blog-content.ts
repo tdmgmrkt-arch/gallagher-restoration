@@ -27,6 +27,18 @@ export type BlogPost = {
   dateModified: string;
   image: string;
   imageAlt: string;
+  /**
+   * SEO title tag, written to fit within what search engines display (~60 chars).
+   * Optional: the eight 2024-25 legacy imports do not carry one, and
+   * `/news/[slug]` falls back to the branded `title` for those.
+   */
+  metaTitle?: string;
+  /**
+   * SEO meta description (~155 chars). Optional, same legacy exception as
+   * `metaTitle`; the fallback is `excerpt`, which is written for the page
+   * itself and runs longer than a description should.
+   */
+  metaDescription?: string;
   body: BlogBlock[];
 };
 
