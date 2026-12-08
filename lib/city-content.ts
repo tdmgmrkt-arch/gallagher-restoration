@@ -8,9 +8,9 @@ export type CityContent = {
   countyName: string;
   isHq?: boolean;
 
-  /** Drive time from Canyon Lake HQ (minutes). 0 = HQ. */
+  /** Drive time from the Canyon Lake office (minutes). 0 = that office. */
   proximityMinutes: number;
-  /** Approximate miles from Canyon Lake HQ. */
+  /** Approximate miles from the Canyon Lake office. */
   proximityMiles?: number;
   /** Freeway or highway route used for dispatch. */
   route?: string;

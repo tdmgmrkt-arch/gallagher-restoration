@@ -8,7 +8,8 @@ export type ServiceCategory =
   | "sewage"
   | "property"
   | "wildfire"
-  | "reconstruction";
+  | "reconstruction"
+  | "contents";
 
 export type ServiceContent = {
   slug: string;

@@ -9,6 +9,7 @@ const MOLD = SERVICE_CATEGORIES.find((c) => c.slug === "mold-remediation")!;
 const SEWAGE = SERVICE_CATEGORIES.find((c) => c.slug === "sewage-clean-up-services")!;
 const PROPERTY = SERVICE_CATEGORIES.find((c) => c.slug === "property-damage-management")!;
 const RECON = SERVICE_CATEGORIES.find((c) => c.slug === "reconstruction")!;
+const CONTENTS = SERVICE_CATEGORIES.find((c) => c.slug === "contents-restoration")!;
 
 type Leaf = { slug: string; label: string };
 
@@ -119,7 +120,7 @@ export function Services() {
           </div>
           <Reveal delay={140}>
             <p className="max-w-[56ch] text-[clamp(15px,1.35vw,19px)] leading-[1.75] text-[#9CA098] text-pretty">
-              Our seasoned professionals are committed to swiftly and effectively mitigating the aftermath of water, fire, mold, and property damage emergencies using proven techniques and professional restoration equipment.
+              Our seasoned professionals are committed to swiftly and effectively mitigating the aftermath of water, fire, mold, contents, and property damage emergencies using proven techniques and professional restoration equipment.
             </p>
           </Reveal>
         </div>
@@ -136,7 +137,7 @@ export function Services() {
                   {WATER.kicker}
                 </div>
                 <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-[#5E635B]">
-                  01 / 06
+                  01 / 07
                 </span>
               </div>
               <h3 className="mt-[22px] max-w-[20ch] text-[clamp(24px,2.6vw,36px)] font-bold leading-[1.12] tracking-[-0.03em] text-balance">
@@ -188,7 +189,7 @@ export function Services() {
                     {cat.kicker}
                   </div>
                   <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-[#5E635B]">
-                    {String(idx + 2).padStart(2, "0")} / 06
+                    {String(idx + 2).padStart(2, "0")} / 07
                   </span>
                 </div>
                 <h3 className="mt-[22px] max-w-[22ch] text-[clamp(22px,2.2vw,30px)] font-bold leading-[1.15] tracking-[-0.03em] text-balance">
@@ -220,6 +221,12 @@ export function Services() {
           </Reveal>
           <Reveal delay={160}>
             <LowProfileCard cat={RECON} index="06" />
+          </Reveal>
+        </div>
+
+        <div className="mt-[clamp(16px,2vw,26px)]">
+          <Reveal>
+            <LowProfileCard cat={CONTENTS} index="07" />
           </Reveal>
         </div>
 

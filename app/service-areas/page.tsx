@@ -19,10 +19,10 @@ export default function ServiceAreasPage() {
         eyebrow="Southern California Coverage"
         title="Service Areas Across"
         accent="4 Counties"
-        intro="Gallagher Restoration is headquartered in Canyon Lake and dispatches 24/7 across Riverside, San Bernardino, Orange, and San Diego counties. Wherever the damage is, we can be on site within 60 minutes."
+        intro="Gallagher Restoration dispatches 24/7 from our offices across Riverside, San Bernardino, Orange, and San Diego counties. Wherever the damage is, we can be on site within 60 minutes."
         crumbs={[{ label: "Home", href: "/" }, { label: "Service Areas" }]}
         backgroundImage="/service-areas-hero.webp"
-        backgroundAlt="Gallagher Restoration fleet lined up at Canyon Lake headquarters at dusk"
+        backgroundAlt="Gallagher Restoration fleet lined up at the Canyon Lake office at dusk"
         backgroundPosition="center 55%"
       />
 
@@ -86,7 +86,6 @@ export default function ServiceAreasPage() {
 
                   <div className="mt-6 grid grid-cols-[repeat(auto-fill,minmax(220px,1fr))]">
                     {cities.map((city, i) => {
-                      const isHq = "isHq" in city && city.isHq;
                       return (
                         <Reveal key={city.slug} delay={(i % 4) * 60}>
                           <Link
@@ -104,11 +103,6 @@ export default function ServiceAreasPage() {
                               <span className="text-[#D4D8CE] transition-colors group-hover:text-[#F4F5F1]">
                                 {city.name}
                               </span>
-                              {isHq ? (
-                                <span className="font-mono text-[10px] uppercase tracking-[0.13em] text-[#8ECE34]">
-                                  HQ
-                                </span>
-                              ) : null}
                             </span>
                             <span className="font-mono text-[11px] text-[#5E635B] transition-colors group-hover:text-[#8ECE34]">
                               &rarr;

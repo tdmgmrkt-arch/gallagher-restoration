@@ -5,6 +5,7 @@ import { Reveal } from "@/components/ui/Reveal";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { Testimonials } from "@/components/sections/Testimonials";
 import { FinalCta } from "@/components/sections/FinalCta";
+import { FinancingBand } from "@/components/sections/FinancingBand";
 import { TrustMarks } from "@/components/ui/TrustMarks";
 import { COMPANY, EMAIL, PHONE, SERVICE_CATEGORIES, SOCIAL_URLS } from "@/lib/site";
 import { CITY_COORDS } from "@/lib/city-coords";
@@ -22,6 +23,7 @@ const CATEGORY_LABEL: Record<ServiceContent["category"], string> = {
   property: "Property Damage",
   wildfire: "Wildfire",
   reconstruction: "Reconstruction",
+  contents: "Contents",
 };
 
 const CATEGORY_HERO: Record<ServiceContent["category"], { src: string; alt: string }> = {
@@ -32,6 +34,10 @@ const CATEGORY_HERO: Record<ServiceContent["category"], { src: string; alt: stri
   wildfire: { src: "/fire-hero.webp", alt: "Glowing wood embers with warm orange heat mapping through the char" },
   property: { src: "/gallagher_team_fleet.webp", alt: "Gallagher Restoration team standing with the company fleet" },
   reconstruction: { src: "/gallagher_team_fleet.webp", alt: "Gallagher Restoration team standing with the company fleet" },
+  contents: {
+    src: "/smoke-clean-up-hero.webp",
+    alt: "A cleaned family photograph after contents restoration",
+  },
 };
 
 const SLUG_HERO: Record<string, { src: string; alt: string }> = {
@@ -164,7 +170,10 @@ export async function ServicePage({ content }: { content: ServiceContent }) {
     "@type": "Service",
     name: content.heroTitle,
     serviceType: labelForSlug(content.slug),
-    category: `${categoryLabel} Damage Restoration`,
+    category:
+      content.category === "contents"
+        ? "Contents Restoration"
+        : `${categoryLabel} Damage Restoration`,
     provider: {
       "@type": "EmergencyService",
       "@id": "https://gallagherrestoration.com/#business",
@@ -590,6 +599,7 @@ export async function ServicePage({ content }: { content: ServiceContent }) {
       ) : null}
 
       <Testimonials />
+      <FinancingBand />
       <FinalCta />
     </>
   );

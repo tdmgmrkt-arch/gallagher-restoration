@@ -3,12 +3,13 @@ import Link from "next/link";
 import { PageHero } from "@/components/ui/PageHero";
 import { Reveal } from "@/components/ui/Reveal";
 import { FinalCta } from "@/components/sections/FinalCta";
+import { FinancingBand } from "@/components/sections/FinancingBand";
 import { SERVICE_CATEGORIES } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Restoration Services | Gallagher Restoration Co.",
   description:
-    "Water, fire, mold, wildfire, sewage, and property damage restoration across Southern California. 24/7 emergency response, on-site within 60 minutes.",
+    "Water, fire, mold, contents, wildfire, sewage, and property damage restoration across Southern California. 24/7 emergency response, on-site within 60 minutes.",
   alternates: { canonical: "/services" },
 };
 
@@ -19,7 +20,7 @@ export default function ServicesPage() {
         eyebrow="Full Service Catalog"
         title="Restoration Services for"
         accent="Every Emergency"
-        intro="From the first phone call to the final restored surface, Gallagher Restoration handles water, fire, mold, wildfire, sewage, and full property damage recovery across Southern California."
+        intro="From the first phone call to the final restored surface, Gallagher Restoration handles water, fire, mold, contents, wildfire, sewage, and full property damage recovery across Southern California."
         crumbs={[{ label: "Home", href: "/" }, { label: "Services" }]}
         backgroundImage="/services-hero.webp"
         backgroundAlt="Gallagher Restoration staging bay with service van and restoration equipment at dusk"
@@ -80,6 +81,7 @@ export default function ServicesPage() {
         </div>
       </section>
 
+      <FinancingBand />
       <FinalCta />
     </>
   );

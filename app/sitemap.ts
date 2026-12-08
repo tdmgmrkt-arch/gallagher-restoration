@@ -16,6 +16,7 @@ const STATIC_ROUTES: Array<{
   { path: "/services", changeFrequency: "weekly", priority: 0.9 },
   { path: "/service-areas", changeFrequency: "weekly", priority: 0.9 },
   { path: "/about", changeFrequency: "monthly", priority: 0.7 },
+  { path: "/financing", changeFrequency: "monthly", priority: 0.6 },
   { path: "/contact-us", changeFrequency: "monthly", priority: 0.8 },
   // Storm-event landing page (Tropical Storm Rachel, Oct 2026). Lives outside the
   // SERVICE_CONTENT set because it is a hand-built paid-traffic page, so it has to

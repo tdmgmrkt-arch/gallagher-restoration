@@ -10,7 +10,7 @@ const STATS = [
     label: "Cities Served",
   },
   { value: "60", suffix: "min", label: "On-Site Response" },
-  { value: "HQ", label: "Canyon Lake, CA" },
+  { value: "60", suffix: "min", label: "Dispatch from our offices" },
 ];
 
 export function ServiceAreas() {
@@ -33,7 +33,7 @@ export function ServiceAreas() {
               </h2>
             </div>
             <p className="max-w-[44ch] text-[15px] leading-[1.75] text-[#8F948A] text-pretty">
-              Gallagher Restoration provides professional restoration and emergency response services throughout Southern California — a 60-minute dispatch radius from our Canyon Lake HQ.
+              Gallagher Restoration provides professional restoration and emergency response services throughout Southern California — we can dispatch within 60 minutes from our offices.
             </p>
           </div>
         </Reveal>
@@ -103,30 +103,14 @@ export function ServiceAreas() {
 
                   {/* Featured cities */}
                   <div className="mt-[22px] flex flex-wrap gap-2">
-                    {featured.map((city) => {
-                      const isHq = "isHq" in city && city.isHq;
-                      return (
-                        <span
-                          key={city.slug}
-                          className={[
-                            "inline-flex items-center gap-1.5 border px-2.5 py-1 text-[12px]",
-                            isHq
-                              ? "border-[rgba(142,206,52,0.35)] bg-[rgba(142,206,52,0.08)] text-[#D9EEB0]"
-                              : "border-[rgba(255,255,255,0.10)] bg-[rgba(255,255,255,0.03)] text-[#C2C6BC]",
-                          ].join(" ")}
-                        >
-                          {isHq ? (
-                            <span className="h-1.5 w-1.5 rounded-full bg-[#8ECE34]" />
-                          ) : null}
-                          {city.name}
-                          {isHq ? (
-                            <span className="ml-1 font-mono text-[9px] uppercase tracking-[0.16em] text-[#8ECE34]">
-                              HQ
-                            </span>
-                          ) : null}
-                        </span>
-                      );
-                    })}
+                    {featured.map((city) => (
+                      <span
+                        key={city.slug}
+                        className="inline-flex items-center gap-1.5 border border-[rgba(255,255,255,0.10)] bg-[rgba(255,255,255,0.03)] px-2.5 py-1 text-[12px] text-[#C2C6BC]"
+                      >
+                        {city.name}
+                      </span>
+                    ))}
                   </div>
 
                   <div className="mt-auto pt-[26px]">
