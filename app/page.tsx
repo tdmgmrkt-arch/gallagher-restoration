@@ -9,6 +9,7 @@ import { Testimonials } from "@/components/sections/Testimonials";
 import { NewsGrid } from "@/components/sections/NewsGrid";
 import { Faq } from "@/components/sections/Faq";
 import { FinalCta } from "@/components/sections/FinalCta";
+import { FinancingBand } from "@/components/sections/FinancingBand";
 import { ADDRESS, COMPANY, EMAIL, FAQS, GBP, PHONE, REVIEWS, SOCIAL_URLS } from "@/lib/site";
 import { CITY_COORDS } from "@/lib/city-coords";
 import { getGoogleReviews } from "@/lib/google-reviews";
@@ -123,6 +124,13 @@ export default async function Home() {
             name: "Storm & Wind Damage Restoration",
           },
         },
+        {
+          "@type": "Offer",
+          itemOffered: {
+            "@type": "Service",
+            name: "Contents Restoration",
+          },
+        },
       ],
     },
     subOrganization: officeNodes(),
@@ -156,6 +164,7 @@ export default async function Home() {
       <WildfireBanner />
       <ServiceAreas />
       <Services />
+      <FinancingBand />
       <About />
       <TeamBand />
       <Process />

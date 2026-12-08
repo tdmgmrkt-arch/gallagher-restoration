@@ -1,6 +1,6 @@
 # Gallagher Restoration Co.
 
-> Gallagher Restoration Co. is a family-owned, IICRC-trained restoration company serving Southern California for 15+ years. 24/7 emergency response for water, fire, mold, sewage, and wildfire damage across Riverside, San Bernardino, Orange, and San Diego counties. Phone: (844) 647-2257. Email: grc.restoration@gallagherrestoration.com. Headquartered in Canyon Lake, CA, with satellite offices in Huntington Beach, CA (Orange County) and Carlsbad, CA (North County San Diego).
+> Gallagher Restoration Co. is a family-owned, IICRC-trained restoration company serving Southern California for 15+ years. 24/7 emergency response for water, fire, mold, contents, sewage, and wildfire damage across Riverside, San Bernardino, Orange, and San Diego counties. Phone: (844) 647-2257. Email: grc.restoration@gallagherrestoration.com. Based in Canyon Lake, CA, with offices in Huntington Beach, CA (Orange County) and Carlsbad, CA (North County San Diego). Core values: faith, family, and honor.
 
 For structured, machine-readable customer actions (emergency phone, request service, primary services, service area), see: https://gallagherrestoration.com/ai-actions.json
 
@@ -13,8 +13,9 @@ Owner and lead: Aaron Gallagher.
 ## Core Pages
 
 - [Home](https://gallagherrestoration.com/): Overview of services, coverage area, and 24/7 emergency response.
-- [About](https://gallagherrestoration.com/about): Company history, family ownership, values, and team.
+- [About](https://gallagherrestoration.com/about): Company history, mission, vision, and core values (faith, family, honor).
 - [Services](https://gallagherrestoration.com/services): Full catalog of restoration services organized by category.
+- [Financing](https://gallagherrestoration.com/financing): Financing available through Hearth. No rates or approval promises. Application: https://app.gethearth.com/partners/gallagher-restoration-inc
 - [Service Areas](https://gallagherrestoration.com/service-areas): 4-county coverage map with county and city links.
 - [Contact Us](https://gallagherrestoration.com/contact-us): Contact form, phone, and what-to-expect steps.
 - [FAQs](https://gallagherrestoration.com/faqs): Common questions about restoration, insurance, and process.
@@ -49,10 +50,11 @@ Owner and lead: Aaron Gallagher.
 - [Sewage Clean-Up](https://gallagherrestoration.com/sewage-clean-up-services): Category-3 sewage backup and biohazard cleanup.
 - [Property Damage Management](https://gallagherrestoration.com/property-damage-management): End-to-end damage management and insurance coordination.
 - [Reconstruction](https://gallagherrestoration.com/reconstruction): Full rebuild and reconstruction after mitigation.
+- [Contents Restoration](https://gallagherrestoration.com/contents-restoration): Emergency packout, contents cleaning, storage, transport, and claim inventory. Phone (844) 647-2257.
 
 ## Counties
 
-- [Riverside County](https://gallagherrestoration.com/riverside-county): HQ county. Fastest response across Southwest Riverside.
+- [Riverside County](https://gallagherrestoration.com/riverside-county): Canyon Lake office is here. Fastest response across Southwest Riverside.
 - [San Bernardino County](https://gallagherrestoration.com/san-bernardino-county): Three-zone coverage; honest ~90 min for Victorville.
 - [Orange County](https://gallagherrestoration.com/orange-county): Coastal marine-layer mold and HOA multi-party projects.
 - [San Diego County](https://gallagherrestoration.com/san-diego-county): Salt-air corrosion and downtown cast-iron plumbing failures.
@@ -60,7 +62,7 @@ Owner and lead: Aaron Gallagher.
 ## Cities
 
 ### Riverside County
-- [Canyon Lake](https://gallagherrestoration.com/canyon-lake-ca) (HQ)
+- [Canyon Lake](https://gallagherrestoration.com/canyon-lake-ca) (office)
 - [Corona](https://gallagherrestoration.com/corona-ca)
 - [Hemet](https://gallagherrestoration.com/hemet-ca)
 - [Lake Elsinore](https://gallagherrestoration.com/lake-elsinore-ca)

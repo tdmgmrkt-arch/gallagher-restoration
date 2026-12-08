@@ -136,7 +136,7 @@ export default function ContactUsPage() {
               </Link>
             </Reveal>
 
-            {/* Headquarters — secondary CTA */}
+            {/* Canyon Lake office — secondary CTA */}
             <Reveal delay={90}>
               <Link
                 href={GBP.directionsUrl}
@@ -145,10 +145,10 @@ export default function ContactUsPage() {
                 className="group flex h-full flex-col border border-[rgba(255,255,255,0.09)] bg-[#121413] p-[clamp(20px,2.2vw,30px)] transition-[border-color,transform] duration-[350ms] ease-[cubic-bezier(0.2,0.7,0.3,1)] hover:-translate-y-[2px] hover:border-[rgba(142,206,52,0.35)]"
               >
                 <div className="font-mono text-[11px] uppercase tracking-[0.18em] text-[#8ECE34]">
-                  Corporate HQ
+                  Canyon Lake Office
                 </div>
                 <div className="mt-5 font-mono text-[11px] uppercase tracking-[0.13em] text-[#7E837A]">
-                  Canyon Lake HQ
+                  Our Office
                 </div>
                 <div className="mt-2 text-[clamp(22px,2.4vw,30px)] font-extrabold leading-[1.15] tracking-[-0.03em] text-[#F4F5F1]">
                   Canyon Lake, CA
@@ -316,7 +316,7 @@ export default function ContactUsPage() {
           <Reveal delay={100}>
             <div className="relative aspect-[16/9] w-full overflow-hidden border border-[rgba(255,255,255,0.06)] bg-[#0B0C0B]">
               <iframe
-                title="Gallagher Restoration headquarters location on Google Maps"
+                title="Gallagher Restoration Canyon Lake office on Google Maps"
                 src={GBP.embedSrc}
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"

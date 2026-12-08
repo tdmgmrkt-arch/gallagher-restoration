@@ -124,7 +124,7 @@ export function SiteHeader() {
           </Link>
 
           {/* Desktop nav */}
-          <nav className="hidden items-stretch gap-[clamp(14px,2vw,30px)] nav:flex">
+          <nav className="hidden items-stretch gap-[clamp(10px,1.3vw,22px)] nav:flex">
             {NAV.map((item) => {
               const triggerKey = MENU_TRIGGERS[item.href] ?? null;
               const isActive = triggerKey !== null && activeMenu === triggerKey;
@@ -544,11 +544,6 @@ function ServiceAreasMega() {
                             className="block h-[1px] w-[10px] bg-[rgba(255,255,255,0.2)] transition-all duration-[220ms] group-hover:w-[16px] group-hover:bg-[#8ECE34]"
                           />
                           {city.name}
-                          {"isHq" in city && city.isHq ? (
-                            <span className="ml-1 font-mono text-[9px] uppercase tracking-[0.16em] text-[#8ECE34]">
-                              HQ
-                            </span>
-                          ) : null}
                         </Link>
                       </li>
                     ))}

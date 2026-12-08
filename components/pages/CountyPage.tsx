@@ -350,11 +350,6 @@ export async function CountyPage({ content }: { content: CountyContent }) {
                   >
                     <span aria-hidden="true" className="block h-[1px] w-[10px] bg-[#8ECE34]" />
                     {c.name}
-                    {c.isHq ? (
-                      <span className="ml-1 font-mono text-[10px] uppercase tracking-[0.13em] text-[#8ECE34]">
-                        HQ
-                      </span>
-                    ) : null}
                   </Link>
                 </Reveal>
               ))}

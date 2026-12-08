@@ -25,7 +25,7 @@ export function About() {
         </Reveal>
         <Reveal delay={120}>
           <div>
-            <Eyebrow>Family. Loyalty. Respect.</Eyebrow>
+            <Eyebrow>Faith. Family. Honor.</Eyebrow>
             <h2 className="mt-[22px] text-[clamp(34px,4.4vw,58px)] font-extrabold leading-[1.02] tracking-[-0.04em]">
               Gallagher Restoration Co.
             </h2>
@@ -33,7 +33,7 @@ export function About() {
               This is Gallagher Restoration, where our commitment to excellence sets us apart in the restoration industry.
             </p>
             <p className="mt-4 max-w-[52ch] text-[clamp(15px,1.35vw,19px)] leading-[1.75] text-[#8F948A] text-pretty">
-              With a legacy built on family, loyalty, and respect, we have established a reputation for reliability when Southern California homeowners need help most.
+              With a legacy built on faith, family, and honor, we have established a reputation for reliability when Southern California homeowners need help most.
             </p>
             <div className="mt-9">
               <ButtonGhost href="/about">About Gallagher Restoration</ButtonGhost>

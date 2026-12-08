@@ -11,11 +11,11 @@
   "metaDescription": "Canyon Lake's local restoration crew. Water, fire, mold, sewage\u201424/7 response, on-site fast. IICRC-trained. Call Gallagher: (844) 647-2257.",
   "heroEyebrow": "24/7 EMERGENCY \u00b7 CANYON LAKE, CA",
   "heroTitle": "Canyon Lake's restoration company\u2014right here, right now",
-  "heroAccent": "Home base. Zero drive time.",
-  "heroIntro": "Gallagher Restoration Co. is headquartered inside Canyon Lake\u2014not a regional dispatch center 40 miles away. When you call at 2 a.m., Aaron's crew loads up and rolls in minutes. We know this community because we live and work inside its gates.",
+  "heroAccent": "Our office is in Canyon Lake.",
+  "heroIntro": "Gallagher Restoration Co. works from our office inside Canyon Lake\u2014not a regional dispatch center 40 miles away. When you call at 2 a.m., Aaron's crew loads up and rolls in minutes. We know this community because we live and work inside its gates.",
   "proofStrip": [
-    { "label": "On-Site In", "value": "~10 min", "hint": "Typical HQ-to-door time inside Canyon Lake" },
-    { "label": "Distance", "value": "HQ", "hint": "We are based inside Canyon Lake" },
+    { "label": "On-Site In", "value": "~10 min", "hint": "Typical arrival time inside Canyon Lake" },
+    { "label": "Distance", "value": "Office", "hint": "We are based inside Canyon Lake" },
     { "label": "Availability", "value": "24 / 7", "hint": "Every day, every hour, real person answers" },
     { "label": "In Business", "value": "15+ yrs", "hint": "Serving Canyon Lake and Riverside County since day one" }
   ],
@@ -69,7 +69,7 @@
   "howWeWork": {
     "eyebrow": "The Process",
     "heading": "What a Canyon Lake call looks like",
-    "body": "You call (844) 647-2257\u2014a real person answers, every hour of every day. Because Gallagher is headquartered inside Canyon Lake, the crew is typically on-site within 10 minutes of that call. We know the gate protocols; access is never a delay. On arrival, we assess the full scope with professional-grade moisture meters and thermal imaging\u2014not a visual guess. You get a clear explanation of what we found and what comes next before a single piece of equipment is placed. Extraction, drying, and containment begin the same visit. If fire or mold is involved, we document everything with photos and written logs from minute one\u2014because your insurance claim depends on a clean paper trail. We work directly with major insurance carriers on your behalf, handling the adjuster coordination so you don\u2019t have to manage two conversations at once. From first call through final reconstruction, the same crew stays on the job. No handoffs. No strangers showing up at your door."
+    "body": "You call (844) 647-2257\u2014a real person answers, every hour of every day. Because Gallagher works from our office inside Canyon Lake, the crew is typically on-site within 10 minutes of that call. We know the gate protocols; access is never a delay. On arrival, we assess the full scope with professional-grade moisture meters and thermal imaging\u2014not a visual guess. You get a clear explanation of what we found and what comes next before a single piece of equipment is placed. Extraction, drying, and containment begin the same visit. If fire or mold is involved, we document everything with photos and written logs from minute one\u2014because your insurance claim depends on a clean paper trail. We work directly with major insurance carriers on your behalf, handling the adjuster coordination so you don\u2019t have to manage two conversations at once. From first call through final reconstruction, the same crew stays on the job. No handoffs. No strangers showing up at your door."
   },
   "whyChoose": {
     "eyebrow": "Why Gallagher",
@@ -85,7 +85,7 @@
   "faqs": [
     {
       "q": "How fast can Gallagher get to Canyon Lake?",
-      "a": "Gallagher is headquartered inside Canyon Lake. Typical on-site time is around 10 minutes from your call\u2014often faster depending on crew location at the time. Gate access is not a delay; we know the protocols."
+      "a": "Our office is inside Canyon Lake. Typical on-site time is around 10 minutes from your call\u2014often faster depending on crew location at the time. Gate access is not a delay; we know the protocols."
     },
     {
       "q": "Do you work with my insurance?",

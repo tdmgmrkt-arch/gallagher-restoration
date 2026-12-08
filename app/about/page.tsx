@@ -11,25 +11,31 @@ import { FinalCta } from "@/components/sections/FinalCta";
 export const metadata: Metadata = {
   title: "About Gallagher Restoration Co. | 15+ Years Serving SoCal",
   description:
-    "Family-owned restoration company serving Southern California for 15+ years. Meet the Gallagher family and how we help homeowners recover after disaster.",
+    "Family-owned restoration company serving Southern California for 15+ years. Our mission, vision, and core values — faith, family, and honor.",
   alternates: { canonical: "/about" },
 };
+
+const MISSION =
+  "Gallagher Restoration Co. exists to restore more than property. We restore peace of mind, guided by faith, grounded in family, and committed to doing right by every person we serve.";
+
+const VISION =
+  "To be the most trusted name in restoration across every community we serve, a company whose faith, family spirit, and honor are as recognizable as our name. As we grow beyond our roots in the Inland Empire, Orange County and San Diego County we will carry these values into every new city we reach.";
 
 const VALUES = [
   {
     kicker: "01",
-    title: "Family",
-    body: "Gallagher Restoration was built by the Gallagher family and is run the same way we would treat our own home — with care, urgency, and respect.",
+    title: "Faith",
+    body: "We believe in something greater than ourselves, and it shows in how we work. We trust in doing the right thing, even when no one is watching, and we have faith in our team to rise to every challenge.",
   },
   {
     kicker: "02",
-    title: "Loyalty",
-    body: "Our customers trust us because we show up, communicate clearly, and stand behind our work long after the emergency is over.",
+    title: "Family",
+    body: "We are a family run company, and we treat our team and our clients like family. That means showing up, following through, and never leaving someone to face a crisis alone.",
   },
   {
     kicker: "03",
-    title: "Respect",
-    body: "Every property we enter belongs to someone — a family, a business, a life in progress. We treat it that way from the first minute we arrive.",
+    title: "Honor",
+    body: "We keep our word. We hold ourselves to a higher standard, take pride in a job done right, and treat every person and every property with the respect they deserve.",
   },
 ];
 
@@ -77,7 +83,7 @@ export default function AboutPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(founderJsonLd) }}
       />
       <PageHero
-        eyebrow="Family. Loyalty. Respect."
+        eyebrow="Faith. Family. Honor."
         title="The Story Behind"
         accent="Gallagher Restoration"
         intro="For more than 15 years, the Gallagher family has responded to water, fire, mold, and wildfire emergencies across Southern California — one home, one family, one crisis at a time."
@@ -218,6 +224,36 @@ export default function AboutPage() {
         </div>
       </section>
 
+      <section className="border-t border-[rgba(255,255,255,0.07)] bg-[#0E100E] py-[clamp(64px,8vw,120px)]">
+        <div className="mx-auto max-w-[1300px] px-[clamp(20px,5vw,56px)]">
+          <Reveal>
+            <div className="max-w-[720px]">
+              <Eyebrow>Why We Exist</Eyebrow>
+              <h2 className="mt-5 text-[clamp(30px,4vw,52px)] font-extrabold leading-[1.03] tracking-[-0.035em]">
+                Mission &amp; Vision
+              </h2>
+            </div>
+          </Reveal>
+          <div className="mt-[clamp(32px,4vw,56px)] grid grid-cols-[repeat(auto-fit,minmax(300px,1fr))] gap-[clamp(20px,2.4vw,32px)]">
+            {[
+              { kicker: "Mission", body: MISSION },
+              { kicker: "Vision", body: VISION },
+            ].map((item, i) => (
+              <Reveal key={item.kicker} delay={i * 90}>
+                <div className="h-full border border-[rgba(255,255,255,0.09)] bg-[#121413] p-[clamp(28px,3.2vw,44px)]">
+                  <div className="font-mono text-[11px] uppercase tracking-[0.16em] text-[#8ECE34]">
+                    {item.kicker}
+                  </div>
+                  <p className="mt-6 text-[clamp(16px,1.4vw,18px)] leading-[1.75] text-[#C2C6BC] text-pretty">
+                    {item.body}
+                  </p>
+                </div>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <section className="border-t border-[rgba(255,255,255,0.07)] bg-[#0B0C0B] py-[clamp(64px,8vw,120px)]">
         <div className="mx-auto max-w-[1300px] px-[clamp(20px,5vw,56px)]">
           <Reveal>
@@ -229,7 +265,7 @@ export default function AboutPage() {
                 </h2>
               </div>
               <p className="max-w-[44ch] text-[15px] leading-[1.7] text-[#8F948A] text-pretty">
-                Three principles have guided every job Gallagher Restoration has ever taken on.
+                Our core values guide how we treat our customers, our teammates, and each other, every day.
               </p>
             </div>
           </Reveal>

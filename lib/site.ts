@@ -69,6 +69,11 @@ export const COMPANY = {
   cslbLicense: "1061640",
 };
 
+/** Third-party financing application. Opens off-site; Gallagher does not set terms. */
+export const HEARTH = {
+  url: "https://app.gethearth.com/partners/gallagher-restoration-inc",
+} as const;
+
 export const ADDRESS = {
   street: "31672 Railroad Canyon Rd",
   locality: "Canyon Lake",
@@ -90,7 +95,7 @@ export const GBP = {
 };
 
 /**
- * All company offices. Canyon Lake is the corporate HQ and the only location with a
+ * All company offices. Canyon Lake is the primary office and the only location with a
  * verified Google Business Profile; the other two are satellite offices.
  *
  * Satellite street addresses are intentionally NOT published. Both are residential
@@ -104,7 +109,7 @@ export const OFFICES = [
   {
     id: "canyon-lake",
     kind: "hq",
-    role: "Corporate Headquarters",
+    role: "Canyon Lake Office",
     locality: "Canyon Lake",
     region: "CA",
     street: ADDRESS.street,
@@ -167,6 +172,7 @@ export const NAV = [
   { label: "Service Areas", href: "/service-areas" },
   { label: "News", href: "/news" },
   { label: "About", href: "/about" },
+  { label: "Financing", href: "/financing" },
   { label: "Contact Us", href: "/contact-us" },
   { label: "FAQs", href: "/faqs" },
 ] as const;
@@ -802,6 +808,16 @@ export const SERVICE_CATEGORIES = [
     summary:
       "Full reconstruction services after mitigation is complete — restoring your property from the studs out.",
     leaves: [{ slug: "reconstruction", label: "Reconstruction Services" }],
+  },
+  {
+    slug: "contents-restoration",
+    kicker: "Contents",
+    title: "Contents Restoration",
+    summary:
+      "Emergency packout, cleaning, storage, transport, and a written inventory for the insurance claim — belongings handled by the same crew as the structure.",
+    leaves: [
+      { slug: "contents-restoration", label: "Packout, Cleaning & Storage" },
+    ],
   },
 ] as const;
 
