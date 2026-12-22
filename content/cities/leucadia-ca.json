@@ -1,0 +1,119 @@
+{
+  "slug": "leucadia-ca",
+  "name": "Leucadia",
+  "countySlug": "san-diego-county",
+  "countyName": "San Diego County",
+  "proximityMinutes": 15,
+  "proximityMiles": 8,
+  "route": "I-5 South from Carlsbad",
+  "metaTitle": "Water & Fire Restoration | Leucadia, CA | Gallagher",
+  "metaDescription": "Water, fire, and mold restoration in Leucadia, CA. 24/7 IICRC-trained response from our Carlsbad office—on-site ~15 min. (844) 647-2257.",
+  "heroEyebrow": "24/7 EMERGENCY · LEUCADIA, CA",
+  "heroTitle": "Leucadia restoration—water, fire, mold, 24/7 response",
+  "heroAccent": "A coastal Encinitas community between the 101 and the railroad.",
+  "heroIntro": "Leucadia is the coastal community on the north side of Encinitas, with beach cottages, 101 storefronts, and hillside homes above the railroad. Gallagher Restoration Co. dispatches from our Carlsbad office, typically on-site within 15 minutes. Call (844) 647-2257 — a real person answers.",
+  "proofStrip": [
+    {
+      "label": "On-Site In",
+      "value": "~15 min",
+      "hint": "Typical arrival from our Carlsbad office"
+    },
+    {
+      "label": "Distance",
+      "value": "8 mi",
+      "hint": "Our Carlsbad office to Leucadia"
+    },
+    {
+      "label": "Availability",
+      "value": "24 / 7",
+      "hint": "Every day, every hour, real person answers"
+    },
+    {
+      "label": "In Business",
+      "value": "15+ yrs",
+      "hint": "Family-owned, Southern California’s restoration team"
+    }
+  ],
+  "localHook": "Leucadia sits between Carlsbad and downtown Encinitas, close enough to the ocean that salt air and morning fog are daily conditions, not seasonal ones. Older cottages west of the 101 have shallow crawl spaces and original windows that leak in wind-driven rain. Homes on the hill above Neptune and Vulcan have 1970s–80s plumbing now in the failure window. The marine layer keeps materials damp, so a small leak becomes a mold problem faster here than inland. Our Carlsbad office is a short run down I-5.",
+  "neighborhoods": {
+    "eyebrow": "Areas We Serve",
+    "heading": "Leucadia neighborhoods we cover",
+    "items": [
+      {
+        "name": "Leucadia Blvd and the 101 corridor",
+        "body": "Cottages and small multifamily buildings close to the beach. Roof leaks, window failures, and crawl-space moisture are the usual water calls."
+      },
+      {
+        "name": "Vulcan Avenue and the railroad side",
+        "body": "Homes between the tracks and the 101 see drainage issues in heavy rain. Water that ponds against foundations finds crawl spaces quickly."
+      },
+      {
+        "name": "Hillside streets above the 101",
+        "body": "1970s–90s homes with copper supply lines in slabs. Pinhole leaks and water-heater failures are common as that housing stock ages."
+      },
+      {
+        "name": "Beacon's and Grandview beach blocks",
+        "body": "Closest to the surf. Salt-air corrosion on exterior plumbing and persistent humidity in west-facing rooms drive mold calls."
+      }
+    ]
+  },
+  "commonDamage": {
+    "eyebrow": "Local Damage Profile",
+    "heading": "What damages Leucadia homes most",
+    "items": [
+      {
+        "title": "Crawl-space moisture",
+        "body": "Older Leucadia cottages often sit on shallow crawl spaces that stay damp from fog and poor drainage. Mold on joists and insulation is a frequent finding."
+      },
+      {
+        "title": "Marine-layer mold",
+        "body": "Humidity stays high even on dry days. Closets, exterior walls, and attic corners on the ocean side of the house are the first places growth appears."
+      },
+      {
+        "title": "Slab and supply-line leaks",
+        "body": "Hillside tract homes have copper lines in concrete. Slow leaks show up as warm spots on flooring or staining at cabinet bases."
+      },
+      {
+        "title": "Storm water intrusion",
+        "body": "Winter rain driven off the ocean gets under eaves and through older window frames. Fast extraction keeps that water from sitting in wall cavities."
+      }
+    ]
+  },
+  "howWeWork": {
+    "eyebrow": "The Process",
+    "heading": "What a Leucadia call looks like",
+    "body": "Call (844) 647-2257. From our Carlsbad office, Leucadia is typically about 15 minutes down I-5. We assess with moisture meters and thermal imaging, walk you through the findings, and start extraction and drying on the first visit. Documentation starts at arrival so your insurance claim has a clean record."
+  },
+  "whyChoose": {
+    "eyebrow": "Why Gallagher",
+    "heading": "Why Leucadia homeowners call Gallagher",
+    "body": "Leucadia is coastal restoration: fog, salt air, older cottages, and hillside slab homes. Gallagher already covers this stretch from Carlsbad. Family-owned, IICRC-trained, one crew from mitigation through rebuild. Assessment is free."
+  },
+  "pricing": {
+    "eyebrow": "What It Costs",
+    "heading": "Honest numbers on restoration cost in Leucadia",
+    "body": "Assessment is free. Most residential restoration jobs in Leucadia fall between $1,500 and $20,000 depending on damage category, affected materials, and how long the source was active before discovery. Gallagher works directly with major insurance carriers, prepares the scope documentation adjusters need, and manages coordination so the claim can move."
+  },
+  "faqs": [
+    {
+      "q": "How fast can Gallagher reach Leucadia?",
+      "a": "Leucadia is typically about 15 minutes from our Carlsbad office via I-5. We answer 24/7."
+    },
+    {
+      "q": "Do you handle mold in Leucadia homes?",
+      "a": "Yes. Coastal humidity and slow leaks make mold a common call in Leucadia. IICRC-trained crews assess hidden moisture, contain growth, remediate affected materials, and document the scope for insurance."
+    },
+    {
+      "q": "Can you respond to a water emergency in Leucadia overnight?",
+      "a": "Yes. Gallagher Restoration Co. operates 24/7. Call (844) 647-2257 and a real person answers at any hour."
+    },
+    {
+      "q": "Do you work with insurance on Leucadia jobs?",
+      "a": "Yes. We document the damage from the first hour, prepare the scope adjusters need, and coordinate directly with major insurance carriers."
+    },
+    {
+      "q": "What does restoration cost in Leucadia?",
+      "a": "Assessment is always free. Most jobs run between $1,500 and $20,000. Scope, affected materials, and discovery timing determine the final number."
+    }
+  ]
+}

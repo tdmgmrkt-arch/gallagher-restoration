@@ -95,21 +95,23 @@ export const GBP = {
 };
 
 /**
- * All company offices. Canyon Lake is the primary office and the only location with a
- * verified Google Business Profile; the other two are satellite offices.
+ * All company offices. Canyon Lake is the corporate headquarters and the only
+ * location with a verified Google Business Profile. Huntington Beach and Carlsbad
+ * are additional offices.
  *
- * Satellite street addresses are intentionally NOT published. Both are residential
- * (Huntington Beach is "125 16th St Apt 1"; Carlsbad is "4623 Buckingham Ln") and
- * neither has its own GBP listing, so a street number buys no ranking signal while
- * risking a suspension and NAP inconsistency on the one profile that does. Add
- * `street`/`postalCode` here only if a staffed commercial location and a verified
- * Google Business Profile are established for that office.
+ * Street addresses for the Huntington Beach and Carlsbad offices are intentionally
+ * NOT published. Both are residential (Huntington Beach is "125 16th St Apt 1";
+ * Carlsbad is "4623 Buckingham Ln") and neither has its own GBP listing, so a
+ * street number buys no ranking signal while risking a suspension and NAP
+ * inconsistency on the one profile that does. Add `street`/`postalCode` here only
+ * if a staffed commercial location and a verified Google Business Profile are
+ * established for that office.
  */
 export const OFFICES = [
   {
     id: "canyon-lake",
     kind: "hq",
-    role: "Canyon Lake Office",
+    role: "Corporate Headquarters",
     locality: "Canyon Lake",
     region: "CA",
     street: ADDRESS.street,
@@ -120,7 +122,7 @@ export const OFFICES = [
   },
   {
     id: "huntington-beach",
-    kind: "satellite",
+    kind: "office",
     role: "Orange County Office",
     locality: "Huntington Beach",
     region: "CA",
@@ -129,7 +131,7 @@ export const OFFICES = [
   },
   {
     id: "carlsbad",
-    kind: "satellite",
+    kind: "office",
     role: "North County San Diego Office",
     locality: "Carlsbad",
     region: "CA",
@@ -140,7 +142,7 @@ export const OFFICES = [
 
 export type Office = {
   id: string;
-  kind: "hq" | "satellite";
+  kind: "hq" | "office";
   role: string;
   locality: string;
   region: string;
@@ -855,6 +857,11 @@ export const CITIES_BY_COUNTY = {
     { slug: "santa-ana-ca", name: "Santa Ana" },
     { slug: "irvine-ca", name: "Irvine" },
     { slug: "huntington-beach-ca", name: "Huntington Beach" },
+    { slug: "newport-beach-ca", name: "Newport Beach" },
+    { slug: "laguna-beach-ca", name: "Laguna Beach" },
+    { slug: "dana-point-ca", name: "Dana Point" },
+    { slug: "san-clemente-ca", name: "San Clemente" },
+    { slug: "seal-beach-ca", name: "Seal Beach" },
   ],
   "san-diego-county": [
     { slug: "san-diego-ca", name: "San Diego" },
@@ -862,7 +869,11 @@ export const CITIES_BY_COUNTY = {
     { slug: "carlsbad-ca", name: "Carlsbad" },
     { slug: "escondido-ca", name: "Escondido" },
     { slug: "oceanside-ca", name: "Oceanside" },
-    { slug: "chula-vista-ca", name: "Chula Vista" },
+    { slug: "encinitas-ca", name: "Encinitas" },
+    { slug: "leucadia-ca", name: "Leucadia" },
+    { slug: "solana-beach-ca", name: "Solana Beach" },
+    { slug: "del-mar-ca", name: "Del Mar" },
+    { slug: "la-jolla-ca", name: "La Jolla" },
   ],
 } as const;
 

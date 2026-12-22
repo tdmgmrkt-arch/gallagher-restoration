@@ -494,7 +494,7 @@ function ServiceAreasMega() {
           <MegaLeftCard
             kicker="4-County Coverage"
             title="Southern California, dispatched in 60 minutes."
-            body="Offices in Canyon Lake, Huntington Beach, and Carlsbad — serving 29 cities across Riverside, San Bernardino, Orange, and San Diego counties."
+            body="Corporate headquarters in Canyon Lake, with offices in Huntington Beach and Carlsbad — serving 38 cities across Riverside, San Bernardino, Orange, and San Diego counties."
             image="/gallagher_fleet_rear.webp"
             imageAlt=""
           />

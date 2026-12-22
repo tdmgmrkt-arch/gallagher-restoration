@@ -107,6 +107,9 @@ export function SiteFooter() {
               <div className="font-mono text-[11px] uppercase tracking-[0.12em] text-[#7E837A]">
                 Offices
               </div>
+              <div className="mt-2 font-mono text-[11px] uppercase tracking-[0.12em] text-[#8ECE34]">
+                Corporate Headquarters
+              </div>
               <div className="mt-2 text-[16px] leading-[1.55] text-[#C6CABF]">
                 {ADDRESS.street}
                 <br />
@@ -120,14 +123,14 @@ export function SiteFooter() {
               >
                 Get Directions &rarr;
               </a>
-              {/* Satellites as one quiet line. Each previously carried its own mono
-                  role label, which stacked five headings into this column and read
-                  as more chrome than content. The city names are the local signal
-                  worth keeping; the roles live on /contact-us and in the
+              {/* Additional offices as one quiet line. Each previously carried its own
+                  mono role label, which stacked five headings into this column and
+                  read as more chrome than content. The city names are the local
+                  signal worth keeping; the roles live on /contact-us and in the
                   subOrganization schema nodes. */}
               <p className="mt-4 text-[14px] leading-[1.55] text-[#8F948A]">
                 Also dispatching from{" "}
-                {OFFICES.filter((o) => o.kind === "satellite").map((o, i, arr) => (
+                {OFFICES.filter((o) => o.kind === "office").map((o, i, arr) => (
                   <span key={o.id}>
                     <span className="whitespace-nowrap text-[#C6CABF]">
                       {o.locality}, {o.region}

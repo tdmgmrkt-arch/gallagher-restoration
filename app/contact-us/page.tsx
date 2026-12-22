@@ -145,10 +145,10 @@ export default function ContactUsPage() {
                 className="group flex h-full flex-col border border-[rgba(255,255,255,0.09)] bg-[#121413] p-[clamp(20px,2.2vw,30px)] transition-[border-color,transform] duration-[350ms] ease-[cubic-bezier(0.2,0.7,0.3,1)] hover:-translate-y-[2px] hover:border-[rgba(142,206,52,0.35)]"
               >
                 <div className="font-mono text-[11px] uppercase tracking-[0.18em] text-[#8ECE34]">
-                  Canyon Lake Office
+                  Corporate Headquarters
                 </div>
                 <div className="mt-5 font-mono text-[11px] uppercase tracking-[0.13em] text-[#7E837A]">
-                  Our Office
+                  Canyon Lake
                 </div>
                 <div className="mt-2 text-[clamp(22px,2.4vw,30px)] font-extrabold leading-[1.15] tracking-[-0.03em] text-[#F4F5F1]">
                   Canyon Lake, CA
@@ -216,16 +216,16 @@ export default function ContactUsPage() {
             </a>
           </Reveal>
 
-          {/* Satellite offices — secondary row, no directions link (service-area offices, not walk-in) */}
+          {/* Additional offices — secondary row, no directions link (service-area offices, not walk-in) */}
           <div className="mt-[clamp(16px,2vw,24px)] grid grid-cols-1 items-stretch gap-[clamp(16px,2vw,24px)] md:grid-cols-2">
-            {OFFICES.filter((o) => o.kind === "satellite").map((o, i) => (
+            {OFFICES.filter((o) => o.kind === "office").map((o, i) => (
               <Reveal key={o.id} delay={i * 90}>
                 <div className="flex h-full flex-col border border-[rgba(255,255,255,0.09)] bg-[#121413] p-[clamp(20px,2.2vw,30px)]">
                   <div className="font-mono text-[11px] uppercase tracking-[0.18em] text-[#8ECE34]">
-                    Satellite Office
+                    {o.role}
                   </div>
                   <div className="mt-5 font-mono text-[11px] uppercase tracking-[0.13em] text-[#7E837A]">
-                    {o.role}
+                    Office
                   </div>
                   <div className="mt-2 text-[clamp(22px,2.4vw,30px)] font-extrabold leading-[1.15] tracking-[-0.03em] text-[#F4F5F1]">
                     {o.locality}, {o.region}

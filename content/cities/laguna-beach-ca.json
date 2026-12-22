@@ -1,0 +1,119 @@
+{
+  "slug": "laguna-beach-ca",
+  "name": "Laguna Beach",
+  "countySlug": "orange-county",
+  "countyName": "Orange County",
+  "proximityMinutes": 25,
+  "proximityMiles": 16,
+  "route": "Coast Highway / I-5 from Huntington Beach",
+  "metaTitle": "Water & Fire Restoration | Laguna Beach, CA | Gallagher",
+  "metaDescription": "Water, fire, and mold restoration in Laguna Beach, CA. 24/7 IICRC-trained response from our Huntington Beach office—on-site ~25 min. (844) 647-2257.",
+  "heroEyebrow": "24/7 EMERGENCY · LAGUNA BEACH, CA",
+  "heroTitle": "Laguna Beach restoration—water, fire, mold, 24/7 response",
+  "heroAccent": "Canyon streets, hillside cottages, and the downtown village.",
+  "heroIntro": "Laguna Beach is a canyon-and-coast city with hillside cottages, downtown village buildings, and homes tucked into narrow streets above the water. Gallagher Restoration Co. dispatches from our Huntington Beach office, typically on-site within 25 minutes. Call (844) 647-2257.",
+  "proofStrip": [
+    {
+      "label": "On-Site In",
+      "value": "~25 min",
+      "hint": "Typical arrival from our Huntington Beach office"
+    },
+    {
+      "label": "Distance",
+      "value": "16 mi",
+      "hint": "Our Huntington Beach office to Laguna Beach"
+    },
+    {
+      "label": "Availability",
+      "value": "24 / 7",
+      "hint": "Every day, every hour, real person answers"
+    },
+    {
+      "label": "In Business",
+      "value": "15+ yrs",
+      "hint": "Family-owned, Southern California’s restoration team"
+    }
+  ],
+  "localHook": "Laguna Beach housing is older, tighter, and more exposed than inland Orange County. Cottages on canyon streets sit close to grade, with crawl spaces that stay damp. Hillside homes deal with drainage: water that runs down a slope finds lower floors. Downtown buildings mix residential and commercial occupancies, so a roof or plumbing leak can affect more than one tenant. Canyon vegetation also means wildfire smoke and ash reach homes even when flames stay inland. Our Huntington Beach office is the closest Gallagher dispatch point.",
+  "neighborhoods": {
+    "eyebrow": "Areas We Serve",
+    "heading": "Laguna Beach neighborhoods we cover",
+    "items": [
+      {
+        "name": "Downtown village",
+        "body": "Older mixed-use buildings. Roof leaks and plumbing failures often affect more than one occupancy."
+      },
+      {
+        "name": "Canyon streets inland from Coast Highway",
+        "body": "Cottages and hillside homes with crawl spaces and slope drainage. Moisture and mold in lower levels are common."
+      },
+      {
+        "name": "North Laguna and Diamond Street",
+        "body": "Coastal residential blocks. Wind-driven rain and salt air drive window, deck, and roof-edge leaks."
+      },
+      {
+        "name": "South Laguna and canyon edges",
+        "body": "Homes closer to open canyon. Smoke and ash exposure during regional wildfire events, plus drainage after storms."
+      }
+    ]
+  },
+  "commonDamage": {
+    "eyebrow": "Local Damage Profile",
+    "heading": "What damages Laguna Beach homes most",
+    "items": [
+      {
+        "title": "Crawl-space moisture in cottages",
+        "body": "Older Laguna cottages sit close to grade. Damp crawl spaces lead to mold on joists and musty interiors."
+      },
+      {
+        "title": "Hillside drainage intrusion",
+        "body": "Slope runoff enters garages and lower floors. Drying has to follow the path the water took."
+      },
+      {
+        "title": "Village roof and plumbing leaks",
+        "body": "Older downtown buildings leak at roofs and supply lines. Fast containment keeps water from reaching neighboring units."
+      },
+      {
+        "title": "Canyon wildfire smoke",
+        "body": "Smoke and ash settle into HVAC systems and porous materials. Post-fire assessment is the right step after a nearby fire, even if the house looks untouched."
+      }
+    ]
+  },
+  "howWeWork": {
+    "eyebrow": "The Process",
+    "heading": "What a Laguna Beach call looks like",
+    "body": "Call (844) 647-2257. From our Huntington Beach office, Laguna Beach is typically about 25 minutes. We map moisture, explain the scope, and start extraction and drying the same visit. Documentation for insurance starts at arrival."
+  },
+  "whyChoose": {
+    "eyebrow": "Why Gallagher",
+    "heading": "Why Laguna Beach homeowners call Gallagher",
+    "body": "Laguna Beach is older coastal and canyon housing with drainage and smoke exposure. Gallagher covers it from Huntington Beach with IICRC-trained crews. Assessment is free. One crew, start to finish."
+  },
+  "pricing": {
+    "eyebrow": "What It Costs",
+    "heading": "Honest numbers on restoration cost in Laguna Beach",
+    "body": "Assessment is free. Most residential restoration jobs in Laguna Beach fall between $1,500 and $20,000 depending on damage category, affected materials, and how long the source was active before discovery. Gallagher works directly with major insurance carriers, prepares the scope documentation adjusters need, and manages coordination so the claim can move."
+  },
+  "faqs": [
+    {
+      "q": "How fast can Gallagher reach Laguna Beach?",
+      "a": "Laguna Beach is typically about 25 minutes from our Huntington Beach office. We answer 24/7."
+    },
+    {
+      "q": "Do you handle mold in Laguna Beach homes?",
+      "a": "Yes. Coastal humidity and slow leaks make mold a common call in Laguna Beach. IICRC-trained crews assess hidden moisture, contain growth, remediate affected materials, and document the scope for insurance."
+    },
+    {
+      "q": "Can you respond to a water emergency in Laguna Beach overnight?",
+      "a": "Yes. Gallagher Restoration Co. operates 24/7. Call (844) 647-2257 and a real person answers at any hour."
+    },
+    {
+      "q": "Do you work with insurance on Laguna Beach jobs?",
+      "a": "Yes. We document the damage from the first hour, prepare the scope adjusters need, and coordinate directly with major insurance carriers."
+    },
+    {
+      "q": "What does restoration cost in Laguna Beach?",
+      "a": "Assessment is always free. Most jobs run between $1,500 and $20,000. Scope, affected materials, and discovery timing determine the final number."
+    }
+  ]
+}

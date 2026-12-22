@@ -91,6 +91,7 @@ export default function AboutPage() {
         backgroundImage="/about-hero.webp"
         backgroundAlt="The Gallagher family in front of a Gallagher Restoration service van at dusk"
         backgroundPosition="center 60%"
+        naturalBackground
       />
 
       <section className="bg-[#0B0C0B] py-[clamp(72px,9vw,132px)]">
@@ -108,7 +109,7 @@ export default function AboutPage() {
                   width={1200}
                   height={1500}
                   sizes="(min-width: 980px) 50vw, 100vw"
-                  className="block aspect-[4/5] w-full object-cover object-[center_22%] [filter:saturate(0.9)_contrast(1.04)] transition-transform duration-[1200ms] ease-[cubic-bezier(0.2,0.7,0.3,1)] group-hover:scale-[1.04]"
+                  className="block aspect-[4/5] w-full object-cover object-[center_22%] transition-transform duration-[1200ms] ease-[cubic-bezier(0.2,0.7,0.3,1)] group-hover:scale-[1.04]"
                 />
               </div>
               <div

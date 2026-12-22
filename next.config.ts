@@ -133,6 +133,11 @@ const nextConfig: NextConfig = {
         destination: "/wildfire",
         permanent: true,
       })),
+      // Chula Vista was removed from the San Diego County city list on 2026-12-16
+      // at the client's request. The city page was live and indexed, so the URL
+      // 301s to San Diego — the closest remaining city page — rather than 404ing.
+      { source: "/chula-vista-ca", destination: "/san-diego-ca", permanent: true },
+      { source: "/chula-vista", destination: "/san-diego-ca", permanent: true },
       ...WORDPRESS_KILLS.map((source) => ({
         source,
         destination: "/",

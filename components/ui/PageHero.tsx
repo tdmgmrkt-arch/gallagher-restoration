@@ -15,6 +15,7 @@ export function PageHero({
   backgroundAlt,
   backgroundPosition = "center",
   subtleBackground = false,
+  naturalBackground = false,
 }: {
   eyebrow: string;
   title: string;
@@ -25,6 +26,8 @@ export function PageHero({
   backgroundAlt?: string;
   backgroundPosition?: string;
   subtleBackground?: boolean;
+  /** Skip the color/contrast filter so a photo of people renders as in the file. */
+  naturalBackground?: boolean;
 }) {
   const breadcrumbJsonLd =
     crumbs && crumbs.length > 1
@@ -62,9 +65,11 @@ export function PageHero({
           priority
           sizes="100vw"
           className={
-            subtleBackground
-              ? "absolute inset-0 object-cover [filter:saturate(0.9)_contrast(1.05)]"
-              : "absolute inset-0 object-cover [filter:saturate(0.85)_contrast(1.05)_brightness(0.85)]"
+            naturalBackground
+              ? "absolute inset-0 object-cover"
+              : subtleBackground
+                ? "absolute inset-0 object-cover [filter:saturate(0.9)_contrast(1.05)]"
+                : "absolute inset-0 object-cover [filter:saturate(0.85)_contrast(1.05)_brightness(0.85)]"
           }
           style={{ objectPosition: backgroundPosition }}
         />
@@ -73,18 +78,22 @@ export function PageHero({
       <div
         className={
           backgroundImage
-            ? subtleBackground
-              ? "pointer-events-none absolute inset-0 bg-[linear-gradient(98deg,rgba(8,9,8,0.85)_0%,rgba(8,9,8,0.62)_38%,rgba(8,9,8,0.18)_70%,rgba(8,9,8,0.32)_100%)]"
-              : "pointer-events-none absolute inset-0 bg-[linear-gradient(98deg,rgba(8,9,8,0.94)_0%,rgba(8,9,8,0.82)_38%,rgba(8,9,8,0.55)_70%,rgba(8,9,8,0.75)_100%)]"
+            ? naturalBackground
+              ? "pointer-events-none absolute inset-0 bg-[linear-gradient(98deg,rgba(8,9,8,0.88)_0%,rgba(8,9,8,0.52)_40%,rgba(8,9,8,0.16)_72%,rgba(8,9,8,0.28)_100%)]"
+              : subtleBackground
+                ? "pointer-events-none absolute inset-0 bg-[linear-gradient(98deg,rgba(8,9,8,0.85)_0%,rgba(8,9,8,0.62)_38%,rgba(8,9,8,0.18)_70%,rgba(8,9,8,0.32)_100%)]"
+                : "pointer-events-none absolute inset-0 bg-[linear-gradient(98deg,rgba(8,9,8,0.94)_0%,rgba(8,9,8,0.82)_38%,rgba(8,9,8,0.55)_70%,rgba(8,9,8,0.75)_100%)]"
             : "pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,rgba(8,9,8,0.9)_0%,rgba(8,9,8,0.7)_40%,#0B0C0B_100%)]"
         }
       />
       {backgroundImage ? (
         <div
           className={
-            subtleBackground
-              ? "pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,rgba(8,9,8,0.35)_0%,rgba(8,9,8,0)_30%,rgba(8,9,8,0.25)_75%,#0B0C0B_100%)]"
-              : "pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,rgba(8,9,8,0.55)_0%,rgba(8,9,8,0)_30%,rgba(8,9,8,0.45)_75%,#0B0C0B_100%)]"
+            naturalBackground
+              ? "pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,rgba(8,9,8,0.28)_0%,rgba(8,9,8,0)_34%,rgba(8,9,8,0.22)_78%,#0B0C0B_100%)]"
+              : subtleBackground
+                ? "pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,rgba(8,9,8,0.35)_0%,rgba(8,9,8,0)_30%,rgba(8,9,8,0.25)_75%,#0B0C0B_100%)]"
+                : "pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,rgba(8,9,8,0.55)_0%,rgba(8,9,8,0)_30%,rgba(8,9,8,0.45)_75%,#0B0C0B_100%)]"
           }
         />
       ) : null}

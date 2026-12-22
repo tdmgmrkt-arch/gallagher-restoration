@@ -1,0 +1,119 @@
+{
+  "slug": "seal-beach-ca",
+  "name": "Seal Beach",
+  "countySlug": "orange-county",
+  "countyName": "Orange County",
+  "proximityMinutes": 20,
+  "proximityMiles": 10,
+  "route": "I-405 North / Coast Highway from Huntington Beach",
+  "metaTitle": "Water & Fire Restoration | Seal Beach, CA | Gallagher",
+  "metaDescription": "Water, fire, and mold restoration in Seal Beach, CA. 24/7 IICRC-trained response from our Huntington Beach office—on-site ~20 min. (844) 647-2257.",
+  "heroEyebrow": "24/7 EMERGENCY · SEAL BEACH, CA",
+  "heroTitle": "Seal Beach restoration—water, fire, mold, 24/7 response",
+  "heroAccent": "Main Street, the pier, Leisure World, and bay-adjacent neighborhoods.",
+  "heroIntro": "Seal Beach is the northern coastal limit of our Orange County city list, with Main Street, pier-side blocks, Leisure World, and neighborhoods along the San Gabriel River and bay. Gallagher Restoration Co. dispatches from our Huntington Beach office, typically on-site within 20 minutes. Call (844) 647-2257.",
+  "proofStrip": [
+    {
+      "label": "On-Site In",
+      "value": "~20 min",
+      "hint": "Typical arrival from our Huntington Beach office"
+    },
+    {
+      "label": "Distance",
+      "value": "10 mi",
+      "hint": "Our Huntington Beach office to Seal Beach"
+    },
+    {
+      "label": "Availability",
+      "value": "24 / 7",
+      "hint": "Every day, every hour, real person answers"
+    },
+    {
+      "label": "In Business",
+      "value": "15+ yrs",
+      "hint": "Family-owned, Southern California’s restoration team"
+    }
+  ],
+  "localHook": "Seal Beach housing includes older cottages near Main Street and the pier, mid-century homes inland, and the Leisure World senior community with its own access and documentation needs. Coastal blocks take salt air and wind-driven rain. Bay and river-adjacent streets see humidity and occasional storm backup. Leisure World units add shared-wall leaks and the need to coordinate with community management. Our Huntington Beach office is a short run up the coast. Seal Beach is the northern end of the Orange County cities we list.",
+  "neighborhoods": {
+    "eyebrow": "Areas We Serve",
+    "heading": "Seal Beach neighborhoods we cover",
+    "items": [
+      {
+        "name": "Main Street and the pier",
+        "body": "Older cottages and small multifamily buildings. Roof leaks, aging plumbing, and crawl-space moisture are the usual calls."
+      },
+      {
+        "name": "Leisure World",
+        "body": "Senior community with shared walls and managed access. Water in one unit often reaches the next; documentation has to satisfy residents, management, and insurers."
+      },
+      {
+        "name": "College Park East and inland tracts",
+        "body": "Mid-century homes with aging supply lines. Slab leaks and water-heater failures show up as flooring and cabinet damage."
+      },
+      {
+        "name": "Bay and river-adjacent streets",
+        "body": "Humidity and storm drainage. Lower floors and garages take water when rain and high tide line up."
+      }
+    ]
+  },
+  "commonDamage": {
+    "eyebrow": "Local Damage Profile",
+    "heading": "What damages Seal Beach homes most",
+    "items": [
+      {
+        "title": "Coastal cottage moisture",
+        "body": "Older homes near the pier have crawl spaces that stay damp. Mold on joists and musty interiors follow."
+      },
+      {
+        "title": "Leisure World shared-wall leaks",
+        "body": "A supply-line or water-heater failure in one unit can wet the neighboring unit. We document both sides."
+      },
+      {
+        "title": "Mid-century plumbing failures",
+        "body": "Aging copper and galvanized lines fail as pinholes and joint leaks. Moisture mapping finds the wet area before demolition."
+      },
+      {
+        "title": "Storm and high-tide intrusion",
+        "body": "Rain plus high tide pushes water toward bay and river streets. Extraction and drying have to start before that water sits in walls."
+      }
+    ]
+  },
+  "howWeWork": {
+    "eyebrow": "The Process",
+    "heading": "What a Seal Beach call looks like",
+    "body": "Call (844) 647-2257. From our Huntington Beach office, Seal Beach is typically about 20 minutes. We map moisture, explain the scope, and start extraction and drying the same visit. For Leisure World, we coordinate access with community management as needed."
+  },
+  "whyChoose": {
+    "eyebrow": "Why Gallagher",
+    "heading": "Why Seal Beach homeowners call Gallagher",
+    "body": "Seal Beach is older coastal housing plus a large senior community with shared walls. Gallagher covers it from Huntington Beach with IICRC-trained crews. Assessment is free. Seal Beach is the northern limit of our Orange County city list."
+  },
+  "pricing": {
+    "eyebrow": "What It Costs",
+    "heading": "Honest numbers on restoration cost in Seal Beach",
+    "body": "Assessment is free. Most residential restoration jobs in Seal Beach fall between $1,500 and $20,000 depending on damage category, affected materials, and how long the source was active before discovery. Gallagher works directly with major insurance carriers, prepares the scope documentation adjusters need, and manages coordination so the claim can move."
+  },
+  "faqs": [
+    {
+      "q": "How fast can Gallagher reach Seal Beach?",
+      "a": "Seal Beach is typically about 20 minutes from our Huntington Beach office. We answer 24/7."
+    },
+    {
+      "q": "Do you handle mold in Seal Beach homes?",
+      "a": "Yes. Coastal humidity and slow leaks make mold a common call in Seal Beach. IICRC-trained crews assess hidden moisture, contain growth, remediate affected materials, and document the scope for insurance."
+    },
+    {
+      "q": "Can you respond to a water emergency in Seal Beach overnight?",
+      "a": "Yes. Gallagher Restoration Co. operates 24/7. Call (844) 647-2257 and a real person answers at any hour."
+    },
+    {
+      "q": "Do you work with insurance on Seal Beach jobs?",
+      "a": "Yes. We document the damage from the first hour, prepare the scope adjusters need, and coordinate directly with major insurance carriers."
+    },
+    {
+      "q": "What does restoration cost in Seal Beach?",
+      "a": "Assessment is always free. Most jobs run between $1,500 and $20,000. Scope, affected materials, and discovery timing determine the final number."
+    }
+  ]
+}

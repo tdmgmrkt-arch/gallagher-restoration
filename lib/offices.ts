@@ -3,7 +3,7 @@ import { COMPANY, OFFICES, PHONE } from "@/lib/site";
 const BASE_URL = "https://gallagherrestoration.com";
 
 /**
- * Satellite offices as schema.org sub-entities of the main Organization.
+ * Additional offices as schema.org sub-entities of the main Organization.
  *
  * Deliberately minimal: no `aggregateRating` (the 61 Google reviews belong to the
  * Canyon Lake profile alone), no `geo`, no `hasMap`, and no `streetAddress` — see
@@ -12,7 +12,7 @@ const BASE_URL = "https://gallagherrestoration.com";
  * validates clean on its own.
  */
 export function officeNodes() {
-  return OFFICES.filter((o) => o.kind === "satellite").map((o) => ({
+  return OFFICES.filter((o) => o.kind === "office").map((o) => ({
     "@type": "LocalBusiness",
     "@id": `${BASE_URL}/#office-${o.id}`,
     name: `${COMPANY.name} — ${o.role}`,
