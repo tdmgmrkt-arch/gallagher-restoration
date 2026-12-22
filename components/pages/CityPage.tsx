@@ -146,7 +146,7 @@ export async function CityPage({ content }: { content: CityContent }) {
         <div className="relative mx-auto grid max-w-[1300px] grid-cols-1 items-start gap-[clamp(36px,5vw,64px)] px-[clamp(20px,5vw,56px)] lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)]">
           <Reveal>
             <div className="flex flex-col">
-              <Eyebrow>{content.isHq ? "Canyon Lake Office" : "On the Ground"}</Eyebrow>
+              <Eyebrow>{content.isHq ? "Corporate Headquarters" : "On the Ground"}</Eyebrow>
               <h2 className="mt-6 max-w-[16ch] text-[clamp(30px,4vw,52px)] font-extrabold leading-[1.04] tracking-[-0.035em] text-balance">
                 {content.isHq ? "We work from Canyon Lake." : `We know ${content.name}.`}
               </h2>

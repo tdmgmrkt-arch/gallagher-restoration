@@ -1,0 +1,119 @@
+{
+  "slug": "san-clemente-ca",
+  "name": "San Clemente",
+  "countySlug": "orange-county",
+  "countyName": "Orange County",
+  "proximityMinutes": 35,
+  "proximityMiles": 22,
+  "route": "I-5 South from Huntington Beach",
+  "metaTitle": "Water & Fire Restoration | San Clemente, CA | Gallagher",
+  "metaDescription": "Water, fire, and mold restoration in San Clemente, CA. 24/7 IICRC-trained response from our Huntington Beach office—on-site ~35 min. (844) 647-2257.",
+  "heroEyebrow": "24/7 EMERGENCY · SAN CLEMENTE, CA",
+  "heroTitle": "San Clemente restoration—water, fire, mold, 24/7 response",
+  "heroAccent": "Spanish village streets, pier-side cottages, and hillside tracts above the I-5.",
+  "heroIntro": "San Clemente is the southern coastal city in Orange County, with a Spanish-village downtown, pier-side cottages, and hillside neighborhoods above the freeway. Gallagher Restoration Co. dispatches from our Huntington Beach office, typically on-site within 35 minutes. Call (844) 647-2257.",
+  "proofStrip": [
+    {
+      "label": "On-Site In",
+      "value": "~35 min",
+      "hint": "Typical arrival from our Huntington Beach office"
+    },
+    {
+      "label": "Distance",
+      "value": "22 mi",
+      "hint": "Our Huntington Beach office to San Clemente"
+    },
+    {
+      "label": "Availability",
+      "value": "24 / 7",
+      "hint": "Every day, every hour, real person answers"
+    },
+    {
+      "label": "In Business",
+      "value": "15+ yrs",
+      "hint": "Family-owned, Southern California’s restoration team"
+    }
+  ],
+  "localHook": "San Clemente housing runs from older cottages near the pier to 1970s–90s tracts in Forster Ranch, Talega, and the hills above Avenida Pico. Coastal blocks take salt air and wind-driven rain. Hillside homes deal with slope drainage and, on the inland edge, wildfire smoke. Tract copper plumbing is in the pinhole-leak window. The marine layer keeps interiors damp after a leak, so drying has to be active, not just open windows. Our Huntington Beach office is the Orange County dispatch point for this city.",
+  "neighborhoods": {
+    "eyebrow": "Areas We Serve",
+    "heading": "San Clemente neighborhoods we cover",
+    "items": [
+      {
+        "name": "Downtown and the pier bowl",
+        "body": "Older cottages and mixed-use buildings. Roof leaks, aging plumbing, and humidity in west-facing rooms are the usual calls."
+      },
+      {
+        "name": "Southwest San Clemente and Cyprus Shore",
+        "body": "Coastal residential streets. Salt air and storm rain drive window, deck, and crawl-space moisture problems."
+      },
+      {
+        "name": "Forster Ranch and Marblehead",
+        "body": "1980s–2000s tract homes. Slab leaks and water-heater failures show up as flooring damage and cabinet staining."
+      },
+      {
+        "name": "Talega and inland hills",
+        "body": "Hillside tracts with slope drainage and canyon-edge smoke exposure during regional wildfire events."
+      }
+    ]
+  },
+  "commonDamage": {
+    "eyebrow": "Local Damage Profile",
+    "heading": "What damages San Clemente homes most",
+    "items": [
+      {
+        "title": "Coastal humidity mold",
+        "body": "Marine-layer moisture keeps wall cavities damp. Mold often appears in closets and exterior walls before it is obvious in living rooms."
+      },
+      {
+        "title": "Tract slab leaks",
+        "body": "Copper lines in concrete from the 1970s–90s fail as pinholes. Moisture mapping finds the wet area before demolition."
+      },
+      {
+        "title": "Hillside drainage",
+        "body": "Slope runoff enters garages and lower floors. Drying has to follow the water path, not just the puddle."
+      },
+      {
+        "title": "Wildfire smoke on the inland edge",
+        "body": "Canyon-adjacent neighborhoods pick up smoke and ash. HVAC systems spread that contamination if they ran during the event."
+      }
+    ]
+  },
+  "howWeWork": {
+    "eyebrow": "The Process",
+    "heading": "What a San Clemente call looks like",
+    "body": "Call (844) 647-2257. From our Huntington Beach office, San Clemente is typically about 35 minutes via I-5. We map moisture, explain the scope, and start extraction and drying the same visit. Insurance documentation starts at arrival."
+  },
+  "whyChoose": {
+    "eyebrow": "Why Gallagher",
+    "heading": "Why San Clemente homeowners call Gallagher",
+    "body": "San Clemente is coastal humidity plus hillside tract housing. Gallagher covers it from Huntington Beach with IICRC-trained crews, free assessment, and direct insurance coordination."
+  },
+  "pricing": {
+    "eyebrow": "What It Costs",
+    "heading": "Honest numbers on restoration cost in San Clemente",
+    "body": "Assessment is free. Most residential restoration jobs in San Clemente fall between $1,500 and $20,000 depending on damage category, affected materials, and how long the source was active before discovery. Gallagher works directly with major insurance carriers, prepares the scope documentation adjusters need, and manages coordination so the claim can move."
+  },
+  "faqs": [
+    {
+      "q": "How fast can Gallagher reach San Clemente?",
+      "a": "San Clemente is typically about 35 minutes from our Huntington Beach office via I-5. We answer 24/7."
+    },
+    {
+      "q": "Do you handle mold in San Clemente homes?",
+      "a": "Yes. Coastal humidity and slow leaks make mold a common call in San Clemente. IICRC-trained crews assess hidden moisture, contain growth, remediate affected materials, and document the scope for insurance."
+    },
+    {
+      "q": "Can you respond to a water emergency in San Clemente overnight?",
+      "a": "Yes. Gallagher Restoration Co. operates 24/7. Call (844) 647-2257 and a real person answers at any hour."
+    },
+    {
+      "q": "Do you work with insurance on San Clemente jobs?",
+      "a": "Yes. We document the damage from the first hour, prepare the scope adjusters need, and coordinate directly with major insurance carriers."
+    },
+    {
+      "q": "What does restoration cost in San Clemente?",
+      "a": "Assessment is always free. Most jobs run between $1,500 and $20,000. Scope, affected materials, and discovery timing determine the final number."
+    }
+  ]
+}

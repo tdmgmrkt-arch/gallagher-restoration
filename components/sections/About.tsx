@@ -17,7 +17,7 @@ export function About() {
                 width={1200}
                 height={1500}
                 sizes="(min-width: 980px) 50vw, 100vw"
-                className="block aspect-[4/5] w-full object-cover object-[center_22%] [filter:saturate(0.9)_contrast(1.04)] transition-transform duration-[1200ms] ease-[cubic-bezier(0.2,0.7,0.3,1)] group-hover:scale-[1.04]"
+                className="block aspect-[4/5] w-full object-cover object-[center_22%] transition-transform duration-[1200ms] ease-[cubic-bezier(0.2,0.7,0.3,1)] group-hover:scale-[1.04]"
               />
             </div>
             <div className="absolute -bottom-[14px] -right-[14px] h-[120px] w-[120px] border-b-2 border-r-2 border-[#8ECE34]" aria-hidden="true" />

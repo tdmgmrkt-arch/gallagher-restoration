@@ -1,0 +1,119 @@
+{
+  "slug": "solana-beach-ca",
+  "name": "Solana Beach",
+  "countySlug": "san-diego-county",
+  "countyName": "San Diego County",
+  "proximityMinutes": 25,
+  "proximityMiles": 16,
+  "route": "I-5 South from Carlsbad",
+  "metaTitle": "Water & Fire Restoration | Solana Beach, CA | Gallagher",
+  "metaDescription": "Water, fire, and mold restoration in Solana Beach, CA. 24/7 IICRC-trained response from our Carlsbad office—on-site ~25 min. (844) 647-2257.",
+  "heroEyebrow": "24/7 EMERGENCY · SOLANA BEACH, CA",
+  "heroTitle": "Solana Beach restoration—water, fire, mold, 24/7 response",
+  "heroAccent": "Bluff-top homes, Cedros Design District, and lagoon-side streets.",
+  "heroIntro": "Solana Beach is a compact coastal city between Encinitas and Del Mar, with bluff-top homes, the Cedros corridor, and streets that drain toward San Elijo Lagoon. Gallagher Restoration Co. dispatches from our Carlsbad office, typically on-site within 25 minutes. Call (844) 647-2257.",
+  "proofStrip": [
+    {
+      "label": "On-Site In",
+      "value": "~25 min",
+      "hint": "Typical arrival from our Carlsbad office"
+    },
+    {
+      "label": "Distance",
+      "value": "16 mi",
+      "hint": "Our Carlsbad office to Solana Beach"
+    },
+    {
+      "label": "Availability",
+      "value": "24 / 7",
+      "hint": "Every day, every hour, real person answers"
+    },
+    {
+      "label": "In Business",
+      "value": "15+ yrs",
+      "hint": "Family-owned, Southern California’s restoration team"
+    }
+  ],
+  "localHook": "Solana Beach packs a lot of housing onto a short stretch of coast. Bluff-top properties take wind-driven rain and salt spray. Homes near the lagoon sit in a humidity pocket that keeps crawl spaces and lower floors damp. Inland toward Lomas Santa Fe, 1960s–80s tract homes have copper plumbing in slabs that is now failing. Condos and townhomes along the 101 add shared-wall water events, where a leak in one unit shows up next door. Our Carlsbad office covers this city as part of the North County coastal run.",
+  "neighborhoods": {
+    "eyebrow": "Areas We Serve",
+    "heading": "Solana Beach neighborhoods we cover",
+    "items": [
+      {
+        "name": "Bluff-top west of the railroad",
+        "body": "Oceanfront and bluff homes take the worst of salt air and winter storms. Window, deck, and roof-edge leaks are common after a south swell and rain together."
+      },
+      {
+        "name": "Cedros Avenue corridor",
+        "body": "Mix of homes, studios, and small commercial buildings. Shared walls mean water from one occupancy can reach the next before anyone sees a stain."
+      },
+      {
+        "name": "Lomas Santa Fe and inland tracts",
+        "body": "1960s–80s housing with aging copper supply lines. Slab leaks and water-heater failures are the usual interior water calls."
+      },
+      {
+        "name": "Lagoon-adjacent streets",
+        "body": "Lower elevation near San Elijo Lagoon. Humidity and poor drainage keep crawl spaces wet and raise mold risk after rain."
+      }
+    ]
+  },
+  "commonDamage": {
+    "eyebrow": "Local Damage Profile",
+    "heading": "What damages Solana Beach homes most",
+    "items": [
+      {
+        "title": "Bluff and storm leaks",
+        "body": "Wind-driven rain finds deck ledgers, window pans, and roof edges on bluff-top homes. Water that enters at the top of a wall can travel a full story before it shows."
+      },
+      {
+        "title": "Shared-wall condo leaks",
+        "body": "Townhomes and condos along the coast share plumbing walls. We document both sides of the wall so each owner and insurer has a clear record."
+      },
+      {
+        "title": "Slab leaks in older tracts",
+        "body": "Copper lines in concrete from the 1960s–80s fail as pinholes. Moisture mapping locates the wet area before any unnecessary demolition."
+      },
+      {
+        "title": "Lagoon humidity mold",
+        "body": "Homes near the lagoon stay damp. Mold in closets, under sinks, and in crawl spaces is a regular follow-on after a slow leak."
+      }
+    ]
+  },
+  "howWeWork": {
+    "eyebrow": "The Process",
+    "heading": "What a Solana Beach call looks like",
+    "body": "Call (844) 647-2257. Crews from our Carlsbad office typically reach Solana Beach in about 25 minutes via I-5. We map the moisture, explain the scope, and start extraction and drying the same visit. Insurance documentation starts at arrival."
+  },
+  "whyChoose": {
+    "eyebrow": "Why Gallagher",
+    "heading": "Why Solana Beach homeowners call Gallagher",
+    "body": "Solana Beach combines bluff exposure, lagoon humidity, and older tract plumbing. Gallagher covers it from Carlsbad with IICRC-trained crews and a single point of contact through reconstruction. Assessment is free."
+  },
+  "pricing": {
+    "eyebrow": "What It Costs",
+    "heading": "Honest numbers on restoration cost in Solana Beach",
+    "body": "Assessment is free. Most residential restoration jobs in Solana Beach fall between $1,500 and $20,000 depending on damage category, affected materials, and how long the source was active before discovery. Gallagher works directly with major insurance carriers, prepares the scope documentation adjusters need, and manages coordination so the claim can move."
+  },
+  "faqs": [
+    {
+      "q": "How fast can Gallagher reach Solana Beach?",
+      "a": "Solana Beach is typically about 25 minutes from our Carlsbad office via I-5. A real person answers 24/7."
+    },
+    {
+      "q": "Do you handle mold in Solana Beach homes?",
+      "a": "Yes. Coastal humidity and slow leaks make mold a common call in Solana Beach. IICRC-trained crews assess hidden moisture, contain growth, remediate affected materials, and document the scope for insurance."
+    },
+    {
+      "q": "Can you respond to a water emergency in Solana Beach overnight?",
+      "a": "Yes. Gallagher Restoration Co. operates 24/7. Call (844) 647-2257 and a real person answers at any hour."
+    },
+    {
+      "q": "Do you work with insurance on Solana Beach jobs?",
+      "a": "Yes. We document the damage from the first hour, prepare the scope adjusters need, and coordinate directly with major insurance carriers."
+    },
+    {
+      "q": "What does restoration cost in Solana Beach?",
+      "a": "Assessment is always free. Most jobs run between $1,500 and $20,000. Scope, affected materials, and discovery timing determine the final number."
+    }
+  ]
+}

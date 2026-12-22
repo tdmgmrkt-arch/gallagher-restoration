@@ -1,0 +1,119 @@
+{
+  "slug": "del-mar-ca",
+  "name": "Del Mar",
+  "countySlug": "san-diego-county",
+  "countyName": "San Diego County",
+  "proximityMinutes": 30,
+  "proximityMiles": 18,
+  "route": "I-5 South from Carlsbad",
+  "metaTitle": "Water & Fire Restoration | Del Mar, CA | Gallagher",
+  "metaDescription": "Water, fire, and mold restoration in Del Mar, CA. 24/7 IICRC-trained response from our Carlsbad office—on-site ~30 min. (844) 647-2257.",
+  "heroEyebrow": "24/7 EMERGENCY · DEL MAR, CA",
+  "heroTitle": "Del Mar restoration—water, fire, mold, 24/7 response",
+  "heroAccent": "Village streets, beach colony homes, and the fairgrounds edge.",
+  "heroIntro": "Del Mar is a small coastal city with beach-colony cottages, hillside homes above the village, and the fairgrounds and racetrack on its south edge. Gallagher Restoration Co. dispatches from our Carlsbad office, typically on-site within 30 minutes. Call (844) 647-2257.",
+  "proofStrip": [
+    {
+      "label": "On-Site In",
+      "value": "~30 min",
+      "hint": "Typical arrival from our Carlsbad office"
+    },
+    {
+      "label": "Distance",
+      "value": "18 mi",
+      "hint": "Our Carlsbad office to Del Mar"
+    },
+    {
+      "label": "Availability",
+      "value": "24 / 7",
+      "hint": "Every day, every hour, real person answers"
+    },
+    {
+      "label": "In Business",
+      "value": "15+ yrs",
+      "hint": "Family-owned, Southern California’s restoration team"
+    }
+  ],
+  "localHook": "Del Mar housing runs from 1920s–40s cottages in the beach colony to later hillside homes looking over the village and the ocean. Older cottages have shallow foundations, original windows, and plumbing that has been patched for decades. Hillside homes deal with drainage: water that sheets off slopes finds lower floors and garages. Salt air works on railings, flashing, and exterior hose bibbs. After a storm, the marine layer keeps interiors from drying on their own. Our Carlsbad office is the closest Gallagher crew to Del Mar.",
+  "neighborhoods": {
+    "eyebrow": "Areas We Serve",
+    "heading": "Del Mar neighborhoods we cover",
+    "items": [
+      {
+        "name": "Beach colony and Ocean Front",
+        "body": "Older cottages closest to the sand. Wind-driven rain, salt corrosion, and crawl-space moisture are the usual findings."
+      },
+      {
+        "name": "Del Mar village",
+        "body": "Mixed residential and small commercial buildings. Roof leaks and plumbing failures in older structures often affect more than one occupancy."
+      },
+      {
+        "name": "Hillside streets above Camino Del Mar",
+        "body": "Later construction with slope drainage. Water that runs off the hill ponds at foundations and garage slabs."
+      },
+      {
+        "name": "Fairgrounds and south Del Mar edge",
+        "body": "Properties near the fairgrounds and river valley see humidity and occasional storm backup from the San Dieguito side."
+      }
+    ]
+  },
+  "commonDamage": {
+    "eyebrow": "Local Damage Profile",
+    "heading": "What damages Del Mar homes most",
+    "items": [
+      {
+        "title": "Cottage crawl-space moisture",
+        "body": "Older Del Mar cottages sit close to grade. Damp crawl spaces lead to mold on joists and musty interiors even without a dramatic leak."
+      },
+      {
+        "title": "Storm and roof-edge leaks",
+        "body": "Winter rain driven off the ocean gets under eaves and through aging roofs. Fast drying matters because the marine layer slows natural evaporation."
+      },
+      {
+        "title": "Hillside drainage intrusion",
+        "body": "Slope runoff enters garages and lower floors. Extraction and drying have to include the path the water took, not just the room where it pooled."
+      },
+      {
+        "title": "Salt-air fixture failures",
+        "body": "Exterior valves, flashing, and copper fittings corrode. A failed hose bibb or supply stub can wet a wall from the outside in."
+      }
+    ]
+  },
+  "howWeWork": {
+    "eyebrow": "The Process",
+    "heading": "What a Del Mar call looks like",
+    "body": "Call (844) 647-2257. From our Carlsbad office, Del Mar is typically about 30 minutes via I-5. We inspect with moisture meters and thermal imaging, explain what we found, and start drying the same visit. Photos and moisture logs support the insurance claim."
+  },
+  "whyChoose": {
+    "eyebrow": "Why Gallagher",
+    "heading": "Why Del Mar homeowners call Gallagher",
+    "body": "Del Mar is older coastal housing plus hillside drainage. Gallagher covers it from Carlsbad with IICRC-trained crews, free assessment, and direct insurance coordination. One crew, start to finish."
+  },
+  "pricing": {
+    "eyebrow": "What It Costs",
+    "heading": "Honest numbers on restoration cost in Del Mar",
+    "body": "Assessment is free. Most residential restoration jobs in Del Mar fall between $1,500 and $20,000 depending on damage category, affected materials, and how long the source was active before discovery. Gallagher works directly with major insurance carriers, prepares the scope documentation adjusters need, and manages coordination so the claim can move."
+  },
+  "faqs": [
+    {
+      "q": "How fast can Gallagher reach Del Mar?",
+      "a": "Del Mar is typically about 30 minutes from our Carlsbad office via I-5. We answer 24/7."
+    },
+    {
+      "q": "Do you handle mold in Del Mar homes?",
+      "a": "Yes. Coastal humidity and slow leaks make mold a common call in Del Mar. IICRC-trained crews assess hidden moisture, contain growth, remediate affected materials, and document the scope for insurance."
+    },
+    {
+      "q": "Can you respond to a water emergency in Del Mar overnight?",
+      "a": "Yes. Gallagher Restoration Co. operates 24/7. Call (844) 647-2257 and a real person answers at any hour."
+    },
+    {
+      "q": "Do you work with insurance on Del Mar jobs?",
+      "a": "Yes. We document the damage from the first hour, prepare the scope adjusters need, and coordinate directly with major insurance carriers."
+    },
+    {
+      "q": "What does restoration cost in Del Mar?",
+      "a": "Assessment is always free. Most jobs run between $1,500 and $20,000. Scope, affected materials, and discovery timing determine the final number."
+    }
+  ]
+}

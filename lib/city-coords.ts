@@ -22,12 +22,21 @@ export const CITY_COORDS: Record<string, [number, number]> = {
   "santa-ana-ca": [33.746, -117.867],
   "irvine-ca": [33.685, -117.826],
   "huntington-beach-ca": [33.660, -117.999],
+  "newport-beach-ca": [33.619, -117.929],
+  "laguna-beach-ca": [33.542, -117.785],
+  "dana-point-ca": [33.467, -117.698],
+  "san-clemente-ca": [33.427, -117.612],
+  "seal-beach-ca": [33.741, -118.105],
   "san-diego-ca": [32.716, -117.161],
   "vista-ca": [33.200, -117.242],
   "carlsbad-ca": [33.158, -117.351],
   "escondido-ca": [33.119, -117.086],
   "oceanside-ca": [33.196, -117.379],
-  "chula-vista-ca": [32.640, -117.084],
+  "encinitas-ca": [33.037, -117.292],
+  "leucadia-ca": [33.066, -117.303],
+  "solana-beach-ca": [32.991, -117.271],
+  "del-mar-ca": [32.960, -117.265],
+  "la-jolla-ca": [32.833, -117.272],
 };
 
 export const COUNTY_LABEL_COORDS: Record<string, [number, number]> = {
